@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="7_lab_work_Islam/7_lab_work_Islam.vcxproj" />
+</Solution>

@@ -44,7 +44,7 @@ The main test used for the laboratory report is:
 With these coordinates:
 
 - `Md Nahidul` starts at **row 3, column 10** and is printed five times downward.
-- `Islam` starts at **row 15, column 20** and is printed seven times across the same row.
+- `Islam` starts at **row 15, column 20**. The seven copies, separated by one space each, occupy columns 20–60.
 
 ## Program Structure
 
@@ -72,12 +72,8 @@ The program uses:
 
 ## Files
 
-```text
-2.1_lab_work_Islam.asm              Assembly source code
-2.1_lab_work_Islam.docx             Laboratory report
-2.1_lab_work_Islam_flowchart.drawio Editable program flowchart
-README.md                            Project description
-```
+- [2.1_lab_work_Islam.asm](./2.1_lab_work_Islam.asm) — assembly source code.
+- [README.md](./README.md) — task, input, and running instructions.
 
 ## Running in EMU8086
 
@@ -86,7 +82,6 @@ README.md                            Project description
 3. Enter the four requested coordinates.
 4. After the final value is accepted, the screen is cleared.
 5. Check that the name appears five times vertically and the surname seven times horizontally from the entered positions.
-
 
 ## Notes
 

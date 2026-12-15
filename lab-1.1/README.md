@@ -1,6 +1,6 @@
-# Laboratory Work 1.1
+# Laboratory Work 1.1 — Fixed-Position Text Output
 
-Laboratory work for the **Systemic Programming** course at **Vilnius University**.
+Laboratory work for the **Systemic Programming** course at **Vilnius University Šiauliai Academy**.
 
 ## Task
 
@@ -10,7 +10,7 @@ The assigned program must:
 2. Print the surname `Islam` starting from **position 2 of line 12**, four times in the same column downward.
 3. Print the name `Md Nahidul` at **line 8, position 7**.
 
-Therefore, the final text appears at:
+With the cursor initially at line 1, column 1, the single output block produces the following positions.
 
 | Text | Lines | Column |
 | --- | --- | ---: |
@@ -37,7 +37,7 @@ The source code was written and edited in **Visual Studio Code** and the program
 
 ## Source File
 
-[1.2_lab_work_Islam.asm](./1.1_lab_work_Islam.asm)
+[1.1_lab_work_Islam.asm](./1.1_lab_work_Islam.asm)
 
 ## Running the Program
 
@@ -45,7 +45,7 @@ The source code was written and edited in **Visual Studio Code** and the program
 2. Select **Compile and Emulate**.
 3. Wait for the program to assemble successfully.
 4. Run the program in the emulator.
-5. Verify that the text appears at the required screen positions.
+5. Verify that the text appears at the required screen positions. These positions assume output starts at the top-left corner of a fresh screen; the program uses relative line breaks and does not clear the screen itself.
 
 ## Expected Output Positions
 

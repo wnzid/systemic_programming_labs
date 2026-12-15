@@ -1,4 +1,4 @@
-# Laboratory Work 1.2
+# Laboratory Work 1.2 — Flower Ring from Name and Surname
 
 Laboratory work for the **Systemic Programming** course at **Vilnius University Šiauliai Academy**.
 
@@ -45,22 +45,28 @@ The source code was written and edited in **Visual Studio Code** and assembled, 
 1. Open `1.2_lab_work_Islam.asm` in **emu8086**.
 2. Select **Compile and Emulate**.
 3. Run the program.
-4. Verify that the flower drawing begins at line 3, column 10.
+4. Verify that the flower drawing begins at line 3, column 10 when output starts at the top-left corner of a fresh screen. The program uses relative line breaks and does not clear the screen itself.
 5. Verify that the letters follow the sequence `MDNAHIDULISLAM`.
 
 ## Expected Output
 
-The program produces a flower-shaped ring using the letters of:
+Starting on line 3, the thirteen printed rows form this pattern.
 
-`MDNAHIDULISLAM`
-
-The first visible character begins at **line 3, column 10**.
-
-The sequence continues one by one throughout the drawing:
-
-`M D N A H I D U L I S L A M`
-
-After the last letter `M`, the sequence starts again from `M`.
+```text
+         MDNAH       IDULI
+         S   LAM   MDN   A
+         H     ID UL     I
+         SLA    M M    DNA
+           HID  ULI  SLA
+             MMD N AHI
+               DULIS
+             LAM M DNA
+           HID  ULI  SLA
+         MMD    N A    HID
+         U     LI SL     A
+         M   MDN   AHI   D
+         ULISL       AMMDN
+```
 
 ## Notes
 
